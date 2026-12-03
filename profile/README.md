@@ -19,7 +19,7 @@ Give Claude Code, Codex, Gemini, OpenCode, Hermes and other coding agents repeat
 | Project | Type | What it does | Install |
 |---|---|---|---|
 | [SEO Operator](https://github.com/marketingskills/seo) | Skill pack | 30 SEO, AEO and GEO skills: AI-crawler foundation scripts, deploy regression snapshots, Tier-3 safety hooks, decision pages, Bing AI visibility and live GSC/GA4 via RefreshAgent (plus [ChatGPT App](https://chatgpt.com/plugins/plugin_asdk_app_6ac5ec2359dc8191899aeb18f6d6db6e)). | `npx skills add marketingskills/seo` |
-| [Computed Knowledge SEO](https://github.com/marketingskills/computed-knowledge-seo) | Skill pack | Combine independent datasets to create new, defensible facts and differentiated SEO/AEO pages. | `npx skills add marketingskills/computed-knowledge-seo` |
+| [Computed Knowledge SEO](https://github.com/marketingskills/computed-knowledge-seo) | Skill pack | Combine independent datasets to create new, defensible facts and differentiated SEO/AEO pages. Core principle: become the original source of a fact, not the best-formatted source of an already-known one. Includes **Reduce Cost of Retrieval**, an opinionated algorithmic-authorship skill with a dependency-parse audit that makes each fact easy for Google and answer engines to extract. | `npx skills add marketingskills/computed-knowledge-seo` |
 
 ### Acquisition, Growth & GTM
 
