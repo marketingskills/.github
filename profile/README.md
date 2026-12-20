@@ -1,76 +1,75 @@
 # Marketing Skills
 
-**Open-source marketing operators for AI agents.**
+**Open-source skills for AI agents, from the first business idea to the next growth experiment.**
 
-Give Claude Code, Codex, Gemini, OpenCode, Hermes and other coding agents repeatable methods for SEO, brand positioning, content, growth, GTM, self-hosted funnels and creative work.
+Choose a task below and run its install command. The collection includes Marketing Skills projects and two companion skills by [Duncan Trevithick](https://github.com/dunctk).
 
-**[Browse the catalogue →](https://marketingskills.net/skills/)**
+[Browse the catalogue](https://marketingskills.net/skills/) · [Ideas](#idea-discovery) · [Strategy](#business-strategy) · [Product](#positioning-and-product-design) · [SEO](#search-strategy-and-publishing) · [Data](#search-data-and-keyword-research) · [Growth](#acquisition-and-growth) · [Creative](#creative-work-and-editing)
 
-## Operators
+**Starting from scratch?** Use [Obvious in Retrospect](https://github.com/dunctk/obvious-in-retrospect) to uncover ideas, then [The Diamond Test](https://github.com/dunctk/The-Diamond-Test) to decide which one deserves a paid experiment.
 
-### Brand & Strategy
+## Idea discovery
 
-| Project | Type | What it does | Install |
-|---|---|---|---|
-| [Brand Alchemy](https://github.com/marketingskills/brand-alchemy) | Single operator | Run an 8-node behavioral branding and positioning decision tree based on Rory Sutherland, Byron Sharp, Roger Martin, Will Guidara and Guru Madhavan. | `npx skills add marketingskills/brand-alchemy` |
+| Skill | Use it to | Install |
+|---|---|---|
+| [Obvious in Retrospect](https://github.com/dunctk/obvious-in-retrospect) | Find overlooked solutions to a stubborn problem and turn them into testable ideas. | `npx skills add dunctk/obvious-in-retrospect` |
 
-### SEO & Data
+## Business strategy
 
-| Project | Type | What it does | Install |
-|---|---|---|---|
-| [SEO Operator](https://github.com/marketingskills/seo) | Skill pack | 30 SEO, AEO and GEO skills: AI-crawler foundation scripts, deploy regression snapshots, Tier-3 safety hooks, decision pages, Bing AI visibility and live GSC/GA4 via RefreshAgent (plus [ChatGPT App](https://chatgpt.com/plugins/plugin_asdk_app_6ac5ec2359dc8191899aeb18f6d6db6e)). | `npx skills add marketingskills/seo` |
-| [Computed Knowledge SEO](https://github.com/marketingskills/computed-knowledge-seo) | Skill pack | Combine independent datasets to create new, defensible facts and differentiated SEO/AEO pages. Core principle: become the original source of a fact, not the best-formatted source of an already-known one. Includes **Reduce Cost of Retrieval**, an opinionated algorithmic-authorship skill with a dependency-parse audit that makes each fact easy for Google and answer engines to extract. | `npx skills add marketingskills/computed-knowledge-seo` |
+| Skill | Use it to | Install |
+|---|---|---|
+| [The Diamond Test](https://github.com/dunctk/The-Diamond-Test) | Decide what customers would still pay for if a frontier model shipped your core feature for free. Compare a new business, a pivot or a joint app. | `npx skills add dunctk/The-Diamond-Test` |
 
-### Acquisition, Growth & GTM
+## Positioning and product design
 
-| Project | Type | What it does | Install |
-|---|---|---|---|
-| [GTM Engineer](https://github.com/marketingskills/gtm-engineer) | Skill pack | Run evidence-first ICP, TAM, signal, enrichment, scoring and human-approved outreach workflows. | `npx skills add marketingskills/gtm-engineer` |
-| [LadderFunnel Architect](https://github.com/marketingskills/ladder-funnel) | Single operator | Design, write and self-host paid acquisition funnels (intro product, order bump, recurring upsell) in your own stack. | `npx skills add marketingskills/ladder-funnel` |
-| [Open Source Growth](https://github.com/marketingskills/open-source-growth) | Skill pack | Audit, package, launch and grow open-source projects. | `npx skills add marketingskills/open-source-growth` |
+| Skill | Use it to | Install |
+|---|---|---|
+| [Brand Alchemy](https://github.com/marketingskills/brand-alchemy) | Choose a distinctive market position and turn it into brand decisions. | `npx skills add marketingskills/brand-alchemy` |
+| [AI-First SaaS Interface Architect](https://github.com/marketingskills/ai-first-saas-interface) | Decide where conversation, visual controls and onboarding belong in an AI product. | `npx skills add marketingskills/ai-first-saas-interface` |
 
-### Writing, Creative & Product UX
+## Search strategy and publishing
 
-| Project | Type | What it does | Install |
-|---|---|---|---|
-| [Plain Language Editor](https://github.com/marketingskills/plain-language-editor) | Single operator | Turn confusing or AI-sounding writing into clear, human, low-reading-age copy. | `npx skills add marketingskills/plain-language-editor` |
-| [Creative Multiverse](https://github.com/marketingskills/creative-multiverse) | Single operator | Produce unusually original but coherent creative work with structured exploration. | `npx skills add marketingskills/creative-multiverse` |
-| [AI-First SaaS Interface Architect](https://github.com/marketingskills/ai-first-saas-interface) | Single operator | Design, critique and specify AI-native SaaS interfaces and first-run onboarding flows. | `npx skills add marketingskills/ai-first-saas-interface` |
+| Skill | Use it to | Install |
+|---|---|---|
+| [SEO Operator](https://github.com/marketingskills/seo) | Audit technical SEO, test releases and improve visibility in search and AI answers. Includes 30 skills and [RefreshAgent for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac5ec2359dc8191899aeb18f6d6db6e). | `npx skills add marketingskills/seo` |
+| [Computed Knowledge SEO](https://github.com/marketingskills/computed-knowledge-seo) | Combine datasets to publish original facts. Includes Reduce Cost of Retrieval for making those facts easier to extract. | `npx skills add marketingskills/computed-knowledge-seo` |
+| [SEO Growth Loop](https://github.com/marketingskills/seo-growth-loop) | Choose a search opportunity, publish a change and measure the result. | `npx skills add marketingskills/seo-growth-loop` |
 
-## Start here
+## Search data and keyword research
 
-Install any operator with the Agent Skills CLI:
+| Skill | Use it to | Install |
+|---|---|---|
+| [Live Search Console Data](https://github.com/marketingskills/live-search-console-data) | Connect an agent to Search Console and GA4 for live performance analysis. | `npx skills add marketingskills/live-search-console-data` |
+| [Authority Mark Keyword Difficulty](https://github.com/marketingskills/authority-mark-keyword-difficulty) | Compare domain ratings across the top search results to assess ranking difficulty. | `npx skills add marketingskills/authority-mark-keyword-difficulty` |
 
-```bash
-npx skills add marketingskills/brand-alchemy
-npx skills add marketingskills/plain-language-editor
-npx skills add marketingskills/computed-knowledge-seo
-```
+## Acquisition and growth
 
-Or install the full SEO Operator pack:
+| Skill | Use it to | Install |
+|---|---|---|
+| [GTM Engineer](https://github.com/marketingskills/gtm-engineer) | Define target customers, size the market, score prospects and prepare outreach for approval. | `npx skills add marketingskills/gtm-engineer` |
+| [LadderFunnel Architect](https://github.com/marketingskills/ladder-funnel) | Design and self-host a paid acquisition funnel from first purchase to recurring offer. | `npx skills add marketingskills/ladder-funnel` |
+| [Open Source Growth](https://github.com/marketingskills/open-source-growth) | Audit, package and launch an open-source project, then grow adoption. | `npx skills add marketingskills/open-source-growth` |
+
+## Creative work and editing
+
+| Skill | Use it to | Install |
+|---|---|---|
+| [Creative Multiverse](https://github.com/marketingskills/creative-multiverse) | Explore different creative directions and develop the strongest into a coherent concept. | `npx skills add marketingskills/creative-multiverse` |
+| [Plain Language Editor](https://github.com/marketingskills/plain-language-editor) | Rewrite dense or generic copy in clear, everyday language. | `npx skills add marketingskills/plain-language-editor` |
+
+## Using the skills
+
+After installing The Diamond Test, try this prompt.
+
+> Use $diamond-test to challenge my business idea. What would survive a free AI competitor, and how could I test demand this week?
+
+You can also install the full SEO Operator pack with the project installer.
 
 ```bash
 curl -fsSL https://marketingskills.net/seo | bash
 ```
 
-Not sure which one you need? Give your agent this:
-
-> Browse https://marketingskills.net/skills/ and choose the appropriate Marketing Skills operator for this task.
-
-## What is an operator?
-
-A Marketing Skills operator packages more than a prompt. It can contain:
-
-- a repeatable decision process
-- domain-specific judgement
-- agent instructions
-- scripts and deterministic utilities
-- examples and references
-- tool integrations
-- ways to verify the result
-- loops for continuing the work
-
-The goal is to make agents useful on real marketing work, not just generic writing tasks.
+Each operator packages a repeatable workflow for agents such as Claude Code, Codex, Gemini, OpenCode and Hermes. Repositories can include instructions, scripts, examples, integrations and checks for the result.
 
 ## Creator & curator
 
