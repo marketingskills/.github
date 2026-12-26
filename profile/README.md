@@ -55,6 +55,7 @@ Choose a task below and run its install command. The collection includes Marketi
 | Skill | Use it to | Install |
 |---|---|---|
 | [Creative Multiverse](https://github.com/marketingskills/creative-multiverse) | Explore different creative directions and develop the strongest into a coherent concept. | `npx skills add marketingskills/creative-multiverse` |
+| [AI Filmmaking](https://github.com/marketingskills/ai-filmmaking) | Develop a film concept, test the edit in Blender and combine generated, rendered and captured shots. | `npx skills add marketingskills/ai-filmmaking` |
 | [Plain Language Editor](https://github.com/marketingskills/plain-language-editor) | Rewrite dense or generic copy in clear, everyday language. | `npx skills add marketingskills/plain-language-editor` |
 
 ## Using the skills

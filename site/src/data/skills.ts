@@ -146,6 +146,26 @@ export const skills: Skill[] = [
     ],
   },
   {
+    slug: "ai-filmmaking",
+    name: "AI Filmmaking",
+    eyebrow: "Creative",
+    kind: "Single operator",
+    tagline: "Test a film in Blender before committing to the final shots.",
+    summary:
+      "Turn a brief into a timed edit. Decide where to use AI footage, Blender renders or live capture, then replace shots while preserving the timing.",
+    repo: "https://github.com/marketingskills/ai-filmmaking",
+    install: "npx skills add marketingskills/ai-filmmaking",
+    categories: ["Creative", "Video", "Ideation"],
+    worksWith: ["Skills-compatible agents", "Blender", "FFmpeg"],
+    capabilities: [
+      "Develop treatments, scripts and shot lists for short films and commercials",
+      "Test blocking, cameras and cut points in an editable Blender scene",
+      "Prepare shot briefs and reference frames for AI video generation",
+      "Replace selected shots and check frame counts in a silent review cut",
+      "Plan sound, colour grading and final delivery checks",
+    ],
+  },
+  {
     slug: "gtm-engineer",
     name: "GTM Engineer",
     eyebrow: "Go to market",
