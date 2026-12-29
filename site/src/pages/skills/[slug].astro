@@ -1,6 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { curator, skills, type Skill } from "../../data/skills";
+import { curator, getSkill, skills, type Skill } from "../../data/skills";
 
 export function getStaticPaths() {
   return skills.map((skill) => ({
@@ -10,11 +10,10 @@ export function getStaticPaths() {
 }
 
 const { skill } = Astro.props as { skill: Skill };
+const pack = skill.includedIn ? getSkill(skill.includedIn) : undefined;
+const related = skill.related.map(getSkill);
 ---
-<Layout
-  title={`${skill.name} | Marketing Skills`}
-  description={skill.summary}
->
+<Layout title={`${skill.name} | Marketing Skills`} description={skill.summary}>
   <section class="page-hero">
     <div class="wrap detail-grid">
       <div>
@@ -22,25 +21,25 @@ const { skill } = Astro.props as { skill: Skill };
         <h1>{skill.name}</h1>
         <p class="hero-copy">{skill.tagline}</p>
         <p class="detail-summary">{skill.summary}</p>
+        {pack && <p>Also included in <a href={`/skills/${pack.slug}/`}>{pack.name}</a>. If you have the full pack, you can skip this install.</p>}
         <div class="actions">
-          <a class="button primary" href={skill.repo}>View source on GitHub ↗</a>
-          <a class="button" href="/skills/">All operators</a>
+          <a class="button primary" href={skill.repo}>View on GitHub ↗</a>
+          {skill.demo && <a class="button" href={skill.demo}>Download the examples ↗</a>}
+          <a class="button" href={`/skills/#${skill.group}`}>More in this category</a>
         </div>
       </div>
       <aside class="terminal-card">
         <p class="terminal-label">Install</p>
         <pre><code>{skill.install}</code></pre>
-        <p class="terminal-note">Works with: {skill.worksWith.join(", ")}</p>
+        <p class="terminal-note">{skill.worksWith.join(" · ")}</p>
+        <a class="terminal-note" href={`${skill.repo}/blob/main/LICENSE`}>{skill.license} licence ↗</a>
       </aside>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap detail-body">
-      <div>
-        <p class="kicker">What it does</p>
-        <h2>Capabilities</h2>
-      </div>
+      <h2>What it does</h2>
       <ul class="capability-list">
         {skill.capabilities.map((capability) => <li>{capability}</li>)}
       </ul>
@@ -49,19 +48,28 @@ const { skill } = Astro.props as { skill: Skill };
 
   <section class="section contrast">
     <div class="wrap split">
-      <div>
-        <p class="kicker">Use it</p>
-        <h2>Give your agent the source.</h2>
-      </div>
+      <h2>Try this prompt</h2>
       <div class="stack">
-        <p>Install the operator, then ask your agent to load it for the marketing task you are working on.</p>
-        <pre class="prompt"><code>{`Use the ${skill.name} operator from ${skill.repo} for this task.`}</code></pre>
+        <p class="prompt">{skill.prompt}</p>
         <p>
-          Want this method implemented on your business or adapted into a private team skill pack?{" "}
+          Need a version for your team?{" "}
           <a href={`${curator.contact}?utm_source=marketingskills&utm_medium=skill_${skill.slug}`}>
             Work with {curator.name} →
           </a>
         </p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap detail-body">
+      <h2>Related skills</h2>
+      <div>
+        {related.map((item) => (
+          <a class="directory-entry" href={`/skills/${item.slug}/`}>
+            <strong>{item.name}</strong>
+            <span>{item.tagline}</span>
+          </a>
+        ))}
       </div>
     </div>
   </section>

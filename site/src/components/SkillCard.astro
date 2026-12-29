@@ -11,5 +11,5 @@ const { skill } = Astro.props as { skill: Skill };
   <div class="chips">
     {skill.categories.map((category) => <span>{category}</span>)}
   </div>
-  <a class="text-link" href={`/skills/${skill.slug}/`}>View operator →</a>
+  <a class="text-link" href={`/skills/${skill.slug}/`}>View skill →</a>
 </article>

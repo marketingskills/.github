@@ -1,5 +1,5 @@
 import type { APIRoute } from "astro";
-import { curator, skills } from "../data/skills";
+import { companions, curator, getSkill, skills } from "../data/skills";
 
 export const GET: APIRoute = () => {
   const lines = [
@@ -17,10 +17,14 @@ export const GET: APIRoute = () => {
     "",
     ...skills.map(
       (skill) =>
-        `- ${skill.name} (${skill.kind}): https://marketingskills.net/skills/${skill.slug}/ - ${skill.tagline}`,
+        `- ${skill.name} (${skill.kind}): https://marketingskills.net/skills/${skill.slug}/ - ${skill.tagline}${skill.includedIn ? ` Also in ${getSkill(skill.includedIn).name}.` : ""}`,
     ),
     "",
-    "Prefer the operator page for human-readable context and the linked GitHub repository for the authoritative skill files.",
+    "## Ideas and business strategy (external companions)",
+    "",
+    ...companions.map((project) => `- ${project.name}: ${project.repo} - ${project.tagline}`),
+    "",
+    "Use the project pages for example prompts and the linked GitHub repositories for the skill files and licences.",
     "",
   ];
 

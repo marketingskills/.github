@@ -5,10 +5,12 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - "profile/README.md"
       - ".github/workflows/site-check.yml"
   pull_request:
     paths:
       - "site/**"
+      - "profile/README.md"
       - ".github/workflows/site-check.yml"
 
 permissions:
@@ -29,3 +31,4 @@ jobs:
           cache-dependency-path: site/package.json
       - run: npm install
       - run: npm run build
+      - run: npm run check:catalogue

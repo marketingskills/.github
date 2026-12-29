@@ -1,5 +1,5 @@
 import type { APIRoute } from "astro";
-import { curator, skills } from "../data/skills";
+import { companions, curator, groups, skills } from "../data/skills";
 
 export const GET: APIRoute = () => {
   return new Response(
@@ -11,6 +11,8 @@ export const GET: APIRoute = () => {
         repository: "https://github.com/marketingskills",
         curator,
         generated_from: "marketingskills/.github/site/src/data/skills.ts",
+        groups,
+        companions,
         skills,
       },
       null,

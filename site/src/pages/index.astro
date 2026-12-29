@@ -1,28 +1,28 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import SkillCard from "../components/SkillCard.astro";
-import { curator, skills } from "../data/skills";
+import { curator, getSkill, skills } from "../data/skills";
 ---
 <Layout>
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="kicker">Open source · agent native · practical</p>
-        <h1>Marketing operators for AI agents.</h1>
+        <p class="kicker">{skills.length} open-source projects</p>
+        <h1>Marketing skills for AI agents.</h1>
         <p class="hero-copy">
           Give Claude Code, Codex, Gemini, OpenCode and other agents repeatable methods for SEO,
-          brand positioning, content, growth, GTM and self-hosted funnels.
+          brand positioning, content, growth, product design and filmmaking.
         </p>
         <div class="actions">
-          <a class="button primary" href="/skills/">Browse operators</a>
+          <a class="button primary" href="/skills/">Browse by task</a>
           <a class="button" href="https://github.com/marketingskills">View on GitHub ↗</a>
         </div>
       </div>
       <aside class="terminal-card" aria-label="Example install command">
         <div class="terminal-top"><span></span><span></span><span></span></div>
-        <p class="terminal-label">Install an operator</p>
-        <pre><code>npx skills add marketingskills/brand-alchemy</code></pre>
-        <p class="terminal-note">Or install the 30-skill SEO &amp; AI-search pack with <code>npx skills add marketingskills/seo</code> (or query live GSC/GA4 inside ChatGPT via the <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ac5ec2359dc8191899aeb18f6d6db6e">RefreshAgent ChatGPT App</a>).</p>
+        <p class="terminal-label">Install a skill</p>
+        <pre><code>{getSkill("brand-alchemy").install}</code></pre>
+        <p class="terminal-note">For search, install <a href="/skills/seo/">SEO Operator</a> with <code>{getSkill("seo").install}</code>. In ChatGPT, connect Search Console and GA4 with the <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ac5ec2359dc8191899aeb18f6d6db6e">RefreshAgent ChatGPT App</a>.</p>
       </aside>
     </div>
   </section>
@@ -31,10 +31,10 @@ import { curator, skills } from "../data/skills";
     <div class="wrap">
       <div class="section-heading">
         <div>
-          <p class="kicker">Operators</p>
-          <h2>Give the agent a method, not just a prompt.</h2>
+          <p class="kicker">Catalogue</p>
+          <h2>What do you want to do?</h2>
         </div>
-        <p>Each project packages judgement, workflow, references and optional deterministic tooling around a real marketing job.</p>
+        <p>Pick a skill for an install command, a prompt to try and links to related projects.</p>
       </div>
       <div class="skill-grid">
         {skills.map((skill) => <SkillCard skill={skill} />)}
@@ -46,11 +46,11 @@ import { curator, skills } from "../data/skills";
     <div class="wrap split">
       <div>
         <p class="kicker">Agent discovery</p>
-        <h2>Built for humans to browse and agents to read.</h2>
+        <h2>Let your agent choose a skill.</h2>
       </div>
       <div class="stack">
-        <p>The same catalogue is exposed as structured JSON and <code>llms.txt</code>, so an agent can discover the right operator for a task.</p>
-        <pre class="prompt"><code>Browse https://marketingskills.net/skills/ and choose the appropriate Marketing Skills operator for this task.</code></pre>
+        <p>The catalogue is available as JSON and plain text. Ask your agent to pick a project for your brief.</p>
+        <pre class="prompt"><code>Browse https://marketingskills.net/skills/ and choose the right Marketing Skills project for this task.</code></pre>
         <div class="actions">
           <a class="button" href="/catalog.json">catalog.json</a>
           <a class="button" href="/llms.txt">llms.txt</a>
@@ -62,15 +62,14 @@ import { curator, skills } from "../data/skills";
   <section class="section">
     <div class="wrap split">
       <div>
-        <p class="kicker">Created &amp; curated by {curator.name}</p>
-        <h2>Use the open-source operators, or hire the person who built them.</h2>
+        <p class="kicker">Consulting</p>
+        <h2>Work with {curator.name}</h2>
       </div>
       <div class="stack">
         <p>
           Marketing Skills is maintained by <a href={curator.about}><strong>{curator.name}</strong></a>,
           an independent UK SEO and AEO consultant and builder of{" "}
-          <a href="https://refreshagent.com/?utm_source=marketingskills">RefreshAgent</a>. Every
-          operator here is MIT-licensed and free to inspect, fork and run with your own tools.
+          <a href="https://refreshagent.com/?utm_source=marketingskills">RefreshAgent</a>. Each project page links to its repository and licence.
         </p>
         <p>
           Need SEO or AEO executed directly on your business, or want a private operator pack wired

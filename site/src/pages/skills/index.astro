@@ -1,26 +1,43 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import SkillCard from "../../components/SkillCard.astro";
-import { categories, skills } from "../../data/skills";
+import { companions, getSkill, groups, skills } from "../../data/skills";
 ---
 <Layout
-  title="Marketing Skills catalogue — operators for AI agents"
-  description="Browse open-source agent operators for SEO, content, growth, GTM, acquisition and creative work."
+  title="Marketing Skills catalogue | Skills for AI agents"
+  description="Choose a marketing skill by task. Find the install command, a prompt to try and related skills for each project."
 >
-  <section class="page-hero">
-    <div class="wrap narrow">
-      <p class="kicker">Catalogue</p>
-      <h1>Marketing Skills</h1>
-      <p class="hero-copy">Open-source operators that package repeatable marketing judgement into workflows an AI agent can actually use.</p>
-      <div class="chips large">
-        {categories.map((category) => <span>{category}</span>)}
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="skill-grid">
-        {skills.map((skill) => <SkillCard skill={skill} />)}
+  <section class="wrap directory">
+    <p class="kicker">Catalogue</p>
+    <h1>Marketing Skills</h1>
+    <p class="hero-copy">Choose a task to find an install command, a first prompt and examples.</p>
+    <div class="directory-grid">
+      <nav class="directory-nav" aria-label="Browse by task">
+        {groups.map(({ id, name }) => <a href={`#${id}`}>{name}</a>)}
+        <a href="#ideas">Ideas and business strategy</a>
+      </nav>
+      <div>
+        {groups.map(({ id, name }) => (
+          <section id={id} class="directory-group">
+            <h2>{name}</h2>
+            {skills.filter((skill) => skill.group === id).map((skill) => (
+              <a class="directory-entry" href={`/skills/${skill.slug}/`}>
+                <strong>{skill.name}</strong>
+                <span>{skill.tagline}</span>
+                {skill.includedIn && <small>Also in {getSkill(skill.includedIn).name}</small>}
+              </a>
+            ))}
+          </section>
+        ))}
+        <section id="ideas" class="directory-group">
+          <h2>Ideas and business strategy</h2>
+          <p>Companion projects by Duncan Trevithick, hosted separately on GitHub.</p>
+          {companions.map((skill) => (
+            <a class="directory-entry" href={skill.repo}>
+              <strong>{skill.name} ↗</strong>
+              <span>{skill.tagline}</span>
+            </a>
+          ))}
+        </section>
       </div>
     </div>
   </section>

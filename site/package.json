@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "profile": "astro build && node scripts/profile.mjs --write",
+    "check:catalogue": "node scripts/profile.mjs",
     "preview": "astro preview",
     "check": "astro check"
   },
